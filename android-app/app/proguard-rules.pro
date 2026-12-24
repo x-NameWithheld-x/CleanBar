@@ -19,3 +19,6 @@
 -keepclassmembers class * extends androidx.activity.ComponentActivity {
     <init>();
 }
+
+# Started by class name via app_process
+-keep class com.cleanbar.hider.shizuku.OverlayMain { *; }
